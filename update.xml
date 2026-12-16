@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-<version>1.0.2</version>
-<url>http://10.10.11.44/VCM_Updates/ContractManagementSetup_V1.0.2.msi</url>
-<checksum algorithm="SHA256">37EF538AAD17B2BF352041C1A00E30DEC066879FE2232B7C6145C57F8E7C90E1</checksum>
-<mandatory>false</mandatory>
+    <version>1.0.2</version>
+    <url>http://10.10.11.44/VCM_Updates/ContractManagementSetup_V1.0.2.msi</url>
+    <checksum algorithm="SHA256">BCD1A4382008AD022334BEC07AA8979B018349C5B2C707D70168F86ACD6B9FF0</checksum>
+    <mandatory>false</mandatory>
 </item>
