@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <item>
-    <version>1.0.1</version>
-    <url>https://github.com/AppDevViva/ContractManagement-Releases/releases/download/v1.0.1/ContractManagementSetup.msi</url>
-    <changelog>https://github.com/AppDevViva/ContractManagement-Releases/releases/tag/v1.0.1</changelog>
-    <mandatory>false</mandatory>
+<version>1.0.2</version>
+<url>http://10.10.11.44/VCM_Updates/ContractManagementSetup_V1.0.2.msi</url>
+<checksum algorithm="SHA256">4249139E701EAB53FCF784F08EDCAC56343FA13CC2EEFB137A31C15D19C0C93A</checksum>
+<mandatory>false</mandatory>
 </item>
