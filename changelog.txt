@@ -1,7 +1,4 @@
-v1.0.1 - Beta Release
+v1.0.2 - Beta Release
 - Beta test version of Contract Management App
 
-v1.0.1 - Bug Fixes
-- Fixed contract dual confirmation prompt.
-- Fixed import preview of artist bulk upload.
-- Fixed individual upload of contracts.
+
